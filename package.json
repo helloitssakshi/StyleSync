@@ -1,0 +1,10 @@
+{
+  "name": "stylesync",
+  "version": "1.0.0",
+  "description": "StyleSync - your personal AI stylist. Build outfits from your own wardrobe.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "check": "node --check js/data.js && node --check js/script.js"
+  }
+}

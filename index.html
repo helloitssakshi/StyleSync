@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StyleSync - your personal AI stylist. Build outfits from your own wardrobe.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <title>StyleSync | Your Style. Your Rules.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/design.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">StyleSync<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#my-wardrobe">My Wardrobe</a>
+            <a href="#stylist">AI Stylist</a>
+            <a href="#inspiration">Inspiration</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+            <a href="#stylist" class="nav-button">Find My Style ↗</a>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="sparkle">✳</span>
+                    YOUR PERSONAL AI STYLIST
+                </div>
+
+                <h1>
+                    Less outfit stress.<br>
+                    More <span>main character</span><br>
+                    energy.
+                </h1>
+
+                <p class="hero-description">
+                    Your wardrobe has more potential than you think.
+                    Discover fresh outfit combinations, find your aesthetic,
+                    and dress for every occasion with your personal AI stylist.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#my-wardrobe" class="primary-button">
+                        Style My Wardrobe ↗
+                    </a>
+
+                    <a href="#inspiration" class="secondary-button">
+                        Explore Looks
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div><strong>6</strong><span>Clothing types</span></div>
+                    <div><strong>4</strong><span>Occasions</span></div>
+                    <div><strong>∞</strong><span>Outfit combos</span></div>
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-icon">✦</span>
+                    YOUR CLOTHES. YOUR VIBE. ENDLESS POSSIBILITIES.
+                </div>
+
+            </div>
+
+
+            <!-- Fashion Image -->
+            <div class="hero-visual">
+
+                <div class="image-frame">
+                    <svg class="hero-art" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb06b"/><stop offset="1" stop-color="#f2681a"/></linearGradient>
+                            <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16345f"/><stop offset="1" stop-color="#0a1628"/></linearGradient>
+                        </defs>
+                        <rect width="300" height="400" fill="url(#bg)"/>
+                        <circle cx="240" cy="90" r="60" fill="#ff8a3d" opacity=".25"/><circle cx="50" cy="330" r="80" fill="#2ee6c5" opacity=".12"/>
+                        <g fill="none" stroke="#2ee6c5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M150 70V56a11 11 0 1 1 11-11"/><path d="M150 70L62 118H238Z"/></g>
+                        <path d="M122 120Q150 148 178 120L198 196Q256 290 282 372H18Q44 290 102 196Z" fill="url(#dg)" stroke="#2ee6c5" stroke-width="3" stroke-linejoin="round"/>
+                        <path d="M102 196Q150 214 198 196" fill="none" stroke="#2ee6c5" stroke-width="4"/>
+                        <g fill="#ff8a3d"><path d="M40 60l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/><path d="M262 210l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+                    </svg>
+                    <img
+                        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85"
+                        alt="Fashion-forward outfit inspiration"
+                     onerror="this.remove()" loading="eager">
+
+                    <div class="image-label">
+                        <span class="label-dot"></span>
+                        YOUR NEXT FAVOURITE LOOK
+                    </div>
+                </div>
+
+                <div class="floating-card style-card">
+                    <div class="mini-icon">✧</div>
+                    <div>
+                        <p class="card-heading">Your style, decoded.</p>
+                        <p class="card-subtext">Made for your kind of vibe</p>
+                    </div>
+                </div>
+
+                <div class="floating-card outfit-card">
+                    <div class="outfit-icon">♡</div>
+                    <div>
+                        <p class="card-heading">Outfit of the day</p>
+                        <p class="card-subtext">Picked just for you</p>
+                    </div>
+                </div>
+
+                <div class="decorative-circle"></div>
+
+            </div>
+
+        </section>
+
+
+        <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>✦ Mix</span><span>✦ Match</span><span>✦ Main character energy</span><span>✦ Your closet</span><span>✦ Your rules</span><span>✦ Outfit of the day</span><span>✦ Zero guesswork</span><span>✦ Mix</span><span>✦ Match</span><span>✦ Main character energy</span><span>✦ Your closet</span><span>✦ Your rules</span><span>✦ Outfit of the day</span><span>✦ Zero guesswork</span></div></div>
+
+        <!-- Features Section -->
+        <section class="features" id="wardrobe">
+
+            <div class="section-heading">
+                <p class="section-label">MEET YOUR NEW STYLE BESTIE</p>
+                <h2>Good outfits. <span>Zero guesswork.</span></h2>
+                <p>Everything you need to make getting dressed your favourite part of the day.</p>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon">👚</div>
+                    <p class="feature-number">01 / YOUR CLOSET</p>
+                    <h3>Your wardrobe, reimagined.</h3>
+                    <p>Upload your clothes and explore new combinations using pieces you already own.</p>
+                    <a href="#my-wardrobe" class="feature-link">Explore wardrobe ↗</a>
+                </article>
+
+                <article class="feature-card highlighted">
+                    <div class="feature-icon">✦</div>
+                    <p class="feature-number">02 / YOUR AI STYLIST</p>
+                    <h3>Meet your outfit match.</h3>
+                    <p>Get personalised outfit suggestions for your mood, occasion, and aesthetic.</p>
+                    <a href="#stylist" class="feature-link">Find my outfit ↗</a>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">☀</div>
+                    <p class="feature-number">03 / DRESS FOR THE DAY</p>
+                    <h3>Outfits that get the vibe.</h3>
+                    <p>Discover outfit ideas suited to your plans and the weather outside.</p>
+                    <a href="#stylist" class="feature-link">Plan my look ↗</a>
+                </article>
+
+            </div>
+
+        </section>
+        <!-- How it works -->
+        <section class="how" id="how">
+            <div class="section-heading">
+                <p class="section-label">HOW IT WORKS</p>
+                <h2>Three steps to <span>a better outfit.</span></h2>
+            </div>
+            <div class="steps">
+                <article class="step"><h3>Upload your closet</h3><p>Add photos of the clothes you already own. They stay private on your device.</p></article>
+                <article class="step"><h3>Pick the occasion</h3><p>College, party, date night or vacation. Tell StyleSync what the day looks like.</p></article>
+                <article class="step"><h3>Get your look</h3><p>Receive a full outfit, shuffle for more, and save your favourites to your lookbook.</p></article>
+            </div>
+        </section>
+
+        <!-- Aesthetics -->
+        <section class="aesthetics" id="aesthetics">
+            <div class="section-heading">
+                <p class="section-label">FIND YOUR AESTHETIC</p>
+                <h2>Which one is <span>your vibe?</span></h2>
+                <p>Tap a style to see what it is all about.</p>
+            </div>
+            <div class="chips" id="chips"></div>
+            <div class="vibe-card" id="vibeCard" aria-live="polite"></div>
+        </section>
+
+        <!-- MY WARDROBE SECTION -->
+
+<section class="wardrobe-section" id="my-wardrobe">
+
+    <div class="section-heading">
+        <p class="section-label">YOUR PERSONAL CLOSET</p>
+        <h2>Your wardrobe, <span>your rules.</span></h2>
+        <p>Upload your favourite clothing pieces and let your styling journey begin.</p>
+    </div>
+
+    <div class="upload-container">
+
+        <label for="clothingUpload" class="upload-box">
+
+            <span class="upload-icon">＋</span>
+
+            <h3>Upload your clothes</h3>
+
+            <p>Click here to select clothing images from your computer.</p>
+
+            <span class="upload-button">Choose Images</span>
+
+            <small>JPG, PNG or WEBP</small>
+
+        </label>
+
+        <input
+            type="file"
+            id="clothingUpload"
+            accept="image/png,image/jpeg,image/webp"
+            multiple
+            hidden
+        >
+
+    </div>
+
+    <div class="wardrobe-heading">
+        <h3>My Collection</h3>
+        <div class="wardrobe-tools">
+            <button class="link-button" id="clearWardrobe" type="button">Clear all</button>
+            <span id="clothingCount">0 items</span>
+        </div>
+    </div>
+
+    <div id="wardrobeGrid" class="wardrobe-grid">
+
+        <div class="empty-wardrobe" id="emptyWardrobe">
+            <span>👚</span>
+            <p>Your wardrobe is waiting!</p>
+            <small>Upload your clothes to see them here.</small>
+        </div>
+
+    </div>
+
+    <button class="primary-button" id="generateOutfit" type="button">
+        ✨ Generate My Outfit
+    </button>
+
+    <div id="outfitResult" class="outfit-result" aria-live="polite"></div>
+
+</section>
+
+
+        <!-- Occasion Section -->
+        <section class="occasion-section" id="stylist">
+
+            <div class="occasion-content">
+                <p class="section-label">WHAT'S THE OCCASION?</p>
+                <h2>Tell us the plans.<br>We'll help with <span>the fit.</span></h2>
+                <p>From everyday casuals to main-character moments, find a look for whatever your day has planned.</p>
+            </div>
+
+            <div class="occasion-grid">
+
+                <button class="occasion-card" data-occasion="College">
+                    <span>🎒</span>
+                    <strong>College</strong>
+                    <small>Everyday cool</small>
+                </button>
+
+                <button class="occasion-card" data-occasion="Party">
+                    <span>🥂</span>
+                    <strong>Party</strong>
+                    <small>Make an entrance</small>
+                </button>
+
+                <button class="occasion-card" data-occasion="Date Night">
+                    <span>♡</span>
+                    <strong>Date Night</strong>
+                    <small>Effortlessly cute</small>
+                </button>
+
+                <button class="occasion-card" data-occasion="Vacation">
+                    <span>🌴</span>
+                    <strong>Vacation</strong>
+                    <small>Out-of-office energy</small>
+                </button>
+
+            </div>
+
+            <p class="occasion-message" id="occasionMessage" aria-live="polite">
+                Pick an occasion to start planning your look.
+            </p>
+
+        </section>
+
+        <!-- Inspiration / Saved Looks -->
+        <section class="inspiration-section" id="inspiration">
+            <div class="section-heading">
+                <p class="section-label">YOUR LOOKBOOK</p>
+                <h2>Saved looks, <span>ready to wear.</span></h2>
+                <p>Every outfit you save lands here, so tomorrow's fit is already sorted.</p>
+            </div>
+            <div class="looks-grid" id="savedLooks"></div>
+        </section>
+
+    </main>
+
+
+    <!-- CTA -->
+    <section class="cta">
+        <p class="section-label">READY WHEN YOU ARE</p>
+        <h2>Your closet is <span>full of outfits.</span><br>Let's find them.</h2>
+        <a href="#my-wardrobe" class="primary-button">Start styling ↗</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">StyleSync<span>.</span></a>
+        <p>Your Style. Your Rules.</p>
+        <nav class="footer-links"><a href="#home">Home</a><a href="#my-wardrobe">My Wardrobe</a><a href="#stylist">AI Stylist</a><a href="#inspiration">Inspiration</a></nav>
+        <p class="footer-copy">Made for every version of you. © 2026 StyleSync</p>
+    </footer>
+
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/aesthetics.js"></script>
+    <script src="js/reveal.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
